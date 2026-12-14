@@ -12,34 +12,9 @@ warns when an agent task is likely to run out mid-flight, and flags daily spend-
 
 ## Screenshot
 
-> **Screenshot placeholder:** run `metermaid seed && metermaid status --task-minutes 30` and drop the
-> capture here as `docs/screenshot.png` (replace this block and uncomment the image below).
 
-<!--
 ![MeterMaid status output](docs/screenshot.png)
--->
 
-```text
-MeterMaid status - 2026-12-14 15:30 UTC (task horizon: 30m)
-
-ACCOUNT                    WINDOW   USED    LIMIT   UTIL  BURN/HR    RESETS IN  PROJECTION                 CAP/DAY
--------------------------  -------  ------  ------  ----  ---------  ---------  -------------------------  ---------------
-anthropic/claude-personal  5h       120.0k  1.00M   12%   120.0k/hr  3h 59m     after reset (in 7h 20m)    $1.90/$10.00
-anthropic/claude-personal  monthly  1.20M   6.00M   20%   3.7k/hr    17d 8h     after reset (in 54d 14h)   $1.90/$10.00
-anthropic/claude-work      5h       640.0k  1.00M   64%   320.0k/hr  2h 59m     in 1h 7m (BEFORE RESET)    $6.35/$25.00
-anthropic/claude-work      monthly  6.40M   12.00M  53%   19.5k/hr   17d 8h     in 11d 22h (BEFORE RESET)  $6.35/$25.00
-openai/codex-team          5h       760.0k  800.0k  95%   190.0k/hr  59m        in 12m (BEFORE RESET)      $31.50/$30.00 !
-openai/codex-team          monthly  4.10M   10.00M  41%   12.5k/hr   17d 8h     after reset (in 19d 15h)   $31.50/$30.00 !
-openai/playground          5h       100.0k  500.0k  20%   50.0k/hr   2h 59m     after reset (in 8h)        $0.80/$5.00
-openai/playground          monthly  2.00M   8.00M   25%   6.1k/hr    17d 8h     after reset (in 40d 22h)   $0.80/$5.00
-
-Warnings:
-  - CAP   openai/codex-team spent $31.50 today, exceeding $30.00/day cap by $1.50
-  - BURN  anthropic/claude-work 5h projects exhaustion in 1h 7m (at 2026-12-14 16:38 UTC), before reset in 2h 59m
-  - BURN  openai/codex-team 5h projects exhaustion in 12m (at 2026-12-14 15:43 UTC), before reset in 59m
-  - TASK  openai/codex-team 5h will run out ~12m into a 30m task (resets in 59m)
-Headroom now: anthropic/claude-personal has the most headroom (monthly window 80% left; $1.90/$10.00 daily cap used)
-```
 
 ## Quickstart
 
