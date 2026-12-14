@@ -2,7 +2,8 @@
 
 > "Plaid for AI agent budgets. One local daemon that watches every AI subscription you have —
 > Claude, ChatGPT, Copilot, GLM, Kimi — shows real-time quota windows, burn rate, and reset countdowns,
-> enforces hard spend caps, and tells you which plan has headroom right now. Zero SaaS, single binary,
+> enforces hard spend caps, and tells you which plan has headroom right now. Open source, self-hosted,
+> single binary — we host nothing, you run everything on your own machine,
 > your credentials never leave your machine."
 
 MeterMaid is a local, single-binary Go daemon/CLI backed by SQLite. It tracks quota windows for your
