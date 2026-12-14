@@ -35,7 +35,7 @@ Honest limitations: fetchers currently implement vendor-shaped /v1/usage contrac
 (Anthropic, OpenAI) with injectable base URLs; Copilot/GLM/Kimi are next; caps warn but
 don't yet block agent processes; there's no daemon loop yet, refresh is one-shot.
 
-Repo: https://github.com/<you>/metermaid
+Repo: https://github.com/Nitrous-0xide/metermaid
 Demo: `go install` + `metermaid seed && metermaid status --task-minutes 30` gives the whole
 story in one table (screenshot in README).
 
@@ -69,7 +69,7 @@ It stays on your disk. 3/
 Weekend project, MVP done: domain model, SQLite history, burn-rate forecasting,
 Anthropic+OpenAI fetchers, CLI.
 Copilot/GLM/Kimi next. PRs very welcome.
-github.com/<you>/metermaid 4/
+github.com/Nitrous-0xide/metermaid 4/
 
 ---
 
@@ -93,7 +93,7 @@ Everything is local — one SQLite file, no hosted component, MIT. Fetchers for 
 and OpenAI are in (vendor-shaped /v1/usage contracts); GLM/Kimi/Copilot are on the roadmap.
 Looking for feedback on the quota-window model and interest in the other vendors.
 
-Repo: https://github.com/<you>/metermaid
+Repo: https://github.com/Nitrous-0xide/metermaid
 
 ### r/selfhosted (shorter, self-host angle first)
 **Title:** MeterMaid – self-hosted quota & spend tracker for all your AI subscriptions (Go + SQLite, single binary)
@@ -103,7 +103,7 @@ Watches the quota windows of every AI subscription you pay for (Claude, ChatGPT,
 GLM/Kimi/Copilot), forecasts when each runs out based on burn rate, warns before agent
 tasks run out mid-flight, and enforces daily spend caps. Single static binary, one SQLite
 file, no external services, credentials never leave the machine. MIT.
-Repo: https://github.com/<you>/metermaid
+Repo: https://github.com/Nitrous-0xide/metermaid
 
 ---
 

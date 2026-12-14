@@ -52,7 +52,7 @@ One line of text over this shot: "One SQLite file. Your quotas never leave your 
 ```sh
 metermaid version
 ```
-End card (static, 3s): repo URL + "MIT · single binary · go install github.com/<you>/metermaid@latest"
+End card (static, 3s): repo URL + "MIT · single binary · go install github.com/Nitrous-0xide/metermaid@latest"
 
 ## Recording commands (pick one)
 
