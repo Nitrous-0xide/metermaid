@@ -1,0 +1,4 @@
+/metermaid
+*.db
+*.db-shm
+*.db-wal
